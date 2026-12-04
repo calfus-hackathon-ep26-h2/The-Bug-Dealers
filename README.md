@@ -1,4 +1,4 @@
-# The Bug Dealers · Aetherion D&A
+# The Bug Dealers · SKEIN
 
 **Source system to insight, run by agents — and the agents are governed.**
 
